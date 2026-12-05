@@ -85,7 +85,6 @@ export const Hero: React.FC = () => {
               <Film className="h-3 w-3 text-[#00E5FF]/70" />
               35MM // ANAMORPHIC
             </span>
-            <span className="hidden sm:inline">24 FPS // FEATURE PRESENTATION</span>
             <span className="inline-flex items-center gap-1.5 text-[#FF2D95]/80">
               <span className="h-1.5 w-1.5 rounded-full bg-[#FF2D95] animate-pulse" />
               REC

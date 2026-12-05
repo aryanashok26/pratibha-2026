@@ -63,7 +63,8 @@ export const EVENTS: PratibhaEvent[] = [
       '[EVENT_INSTRUCTION_1C]',
     ],
     posterUrl: '/posters/event-01.jpg',
-    googleFormUrl: '[GOOGLE_FORM_LINK_1]',
+    googleFormUrl:
+      'https://docs.google.com/forms/d/e/1FAIpQLSfZffVBpVKfxVZfwvge4lo-bGM6VCNn8OSqccr0VVo8xJ5Ttg/viewform?usp=publish-editor',
     accent: 'cyan',
     accentHex: '#00E5FF',
     frameCode: 'REEL-01 // 35MM-CYBER',
@@ -86,7 +87,8 @@ export const EVENTS: PratibhaEvent[] = [
       '[EVENT_INSTRUCTION_2C]',
     ],
     posterUrl: '/posters/event-02.jpg',
-    googleFormUrl: '[GOOGLE_FORM_LINK_2]',
+    googleFormUrl:
+      'https://docs.google.com/forms/d/e/1FAIpQLSc64WKYadwVMFseDBCVJACKREGsWS3INiVEb2R4m2MJV7LO-w/viewform?usp=publish-editor',
     accent: 'magenta',
     accentHex: '#FF2D95',
     frameCode: 'REEL-02 // NOIR-ARCADE',
@@ -109,7 +111,8 @@ export const EVENTS: PratibhaEvent[] = [
       '[EVENT_INSTRUCTION_3C]',
     ],
     posterUrl: '/posters/event-03.jpg',
-    googleFormUrl: '[GOOGLE_FORM_LINK_3]',
+    googleFormUrl:
+      'https://docs.google.com/forms/d/e/1FAIpQLSfCJR1-16ruGZwOFUJqUPfta2fTT1VJ6jkYfUkY2s54MvxDPg/viewform?usp=publish-editor',
     accent: 'purple',
     accentHex: '#8B5CF6',
     frameCode: 'REEL-03 // PRISM-STAGE',
