@@ -3,19 +3,24 @@
 @theme {
   --font-display: "Bebas Neue", "Anton", sans-serif;
   --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --color-obsidian: #080808;
+  /* CINEMATIC COLOR PALETTE */
+  --color-obsidian: #070707;
   --color-charcoal: #111111;
-  --color-cyan-electric: #00e5ff;
-  --color-magenta-neon: #ff2d95;
-  --color-violet-subtle: #8b5cf6;
+  --color-cinema-red: #e11d2e;
+  --color-crimson: #8b101c;
+  --color-electric-blue: #00b8ff;
+  --color-cyan-electric: #00b8ff;
+  --color-magenta-neon: #e11d2e;
+  --color-violet-subtle: #315b91;
   --color-pearl: #f5f5f5;
+  --color-metallic: #a6a6a6;
 }
 
 @layer base {
   html {
-    background-color: #080808;
+    background-color: #070707;
     color: #f5f5f5;
     font-family: var(--font-sans);
     overflow-x: hidden;
@@ -23,76 +28,76 @@
   }
 
   body {
-    background-color: #080808;
+    background-color: #070707;
     color: #f5f5f5;
     overflow-x: hidden;
     min-height: 100vh;
   }
 
   ::selection {
-    background: rgba(0, 229, 255, 0.28);
-    color: #00e5ff;
+    background: rgba(225, 29, 46, 0.35);
+    color: #ffffff;
   }
 }
 
-/* Custom thin dark scrollbar */
+/* CINEMATIC SCROLLBAR */
 ::-webkit-scrollbar {
   width: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #080808;
+  background: #070707;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #222222;
+  background: #65121b;
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #00e5ff;
+  background: #e11d2e;
 }
 
-/* Cinematic 35mm Film Grain Overlay */
+/* 35MM FILM GRAIN */
 .film-grain {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.45'/%3E%3C/svg%3E");
   animation: grainShift 0.8s steps(4) infinite;
 }
 
 @keyframes grainShift {
+
   0%,
   100% {
     transform: translate(0, 0);
   }
+
   25% {
     transform: translate(-1.5%, 1%);
   }
+
   50% {
     transform: translate(1%, -1.5%);
   }
+
   75% {
     transform: translate(-1%, -1%);
   }
 }
 
-/* Subtle CRT / Cinema Projector Scanlines */
+/* CINEMA PROJECTOR SCANLINES */
 .scanlines {
-  background: repeating-linear-gradient(
-    to bottom,
-    rgba(255, 255, 255, 0) 0px,
-    rgba(255, 255, 255, 0) 2px,
-    rgba(0, 0, 0, 0.28) 3px,
-    rgba(0, 0, 0, 0.28) 4px
-  );
+  background: repeating-linear-gradient(to bottom,
+      transparent 0px,
+      transparent 2px,
+      rgba(0, 0, 0, 0.28) 3px,
+      rgba(0, 0, 0, 0.28) 4px);
 }
 
 .scanline-sweep {
-  background: linear-gradient(
-    to bottom,
-    transparent 0%,
-    rgba(0, 229, 255, 0.04) 50%,
-    transparent 100%
-  );
+  background: linear-gradient(to bottom,
+      transparent 0%,
+      rgba(0, 184, 255, 0.05) 50%,
+      transparent 100%);
   animation: scanSweep 9s linear infinite;
 }
 
@@ -100,21 +105,20 @@
   0% {
     transform: translateY(-100%);
   }
+
   100% {
     transform: translateY(100vh);
   }
 }
 
-/* Cinematic Spotlight Sweep */
+/* CINEMATIC SPOTLIGHT */
 .spotlight-sweep {
-  background: conic-gradient(
-    from 165deg at 50% -10%,
-    transparent 0deg,
-    rgba(0, 229, 255, 0.09) 18deg,
-    rgba(245, 245, 245, 0.05) 26deg,
-    rgba(139, 92, 246, 0.07) 36deg,
-    transparent 54deg
-  );
+  background: conic-gradient(from 165deg at 50% -10%,
+      transparent 0deg,
+      rgba(225, 29, 46, 0.13) 18deg,
+      rgba(245, 245, 245, 0.04) 26deg,
+      rgba(0, 184, 255, 0.09) 36deg,
+      transparent 54deg);
   animation: spotlightRotate 14s ease-in-out infinite alternate;
 }
 
@@ -122,37 +126,53 @@
   0% {
     transform: rotate(-10deg) scale(1.05);
   }
+
   100% {
     transform: rotate(10deg) scale(1.1);
   }
 }
 
-/* 35mm Film Sprocket Strip */
+/* 35MM FILM SPROCKETS */
 .film-sprockets {
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0px,
-    transparent 12px,
-    rgba(245, 245, 245, 0.14) 12px,
-    rgba(245, 245, 245, 0.14) 22px,
-    transparent 22px,
-    transparent 34px
-  );
+  background-image: repeating-linear-gradient(to bottom,
+      transparent 0px,
+      transparent 12px,
+      rgba(245, 245, 245, 0.14) 12px,
+      rgba(245, 245, 245, 0.14) 22px,
+      transparent 22px,
+      transparent 34px);
 }
 
 .film-sprockets-horizontal {
-  background-image: repeating-linear-gradient(
-    to right,
-    transparent 0px,
-    transparent 14px,
-    rgba(245, 245, 245, 0.14) 14px,
-    rgba(245, 245, 245, 0.14) 26px,
-    transparent 26px,
-    transparent 40px
-  );
+  background-image: repeating-linear-gradient(to right,
+      transparent 0px,
+      transparent 14px,
+      rgba(245, 245, 245, 0.14) 14px,
+      rgba(245, 245, 245, 0.14) 26px,
+      transparent 26px,
+      transparent 40px);
 }
 
-/* Subtle Glitch Effect on Card Hover & Hero Accents */
+/* CINEMATIC GLOW UTILITIES */
+.glow-red {
+  box-shadow: 0 0 12px rgba(225, 29, 46, 0.35),
+    0 0 30px rgba(225, 29, 46, 0.12);
+}
+
+.glow-blue {
+  box-shadow: 0 0 12px rgba(0, 184, 255, 0.35),
+    0 0 30px rgba(0, 184, 255, 0.12);
+}
+
+.text-glow-red {
+  text-shadow: 0 0 12px rgba(225, 29, 46, 0.65);
+}
+
+.text-glow-blue {
+  text-shadow: 0 0 12px rgba(0, 184, 255, 0.65);
+}
+
+/* GLITCH EFFECT */
 .glitch-hover {
   position: relative;
 }
@@ -167,33 +187,39 @@
     transform: translate(0);
     text-shadow: none;
   }
+
   20% {
     transform: translate(-2px, 1px);
-    text-shadow: 2px 0 #ff2d95, -2px 0 #00e5ff;
+    text-shadow: 2px 0 #e11d2e, -2px 0 #00b8ff;
   }
+
   40% {
     transform: translate(2px, -1px);
-    text-shadow: -2px 0 #ff2d95, 2px 0 #00e5ff;
+    text-shadow: -2px 0 #e11d2e, 2px 0 #00b8ff;
   }
+
   60% {
     transform: translate(-1px, 0);
-    text-shadow: 1px 0 #8b5cf6, -1px 0 #00e5ff;
+    text-shadow: 1px 0 #e11d2e, -1px 0 #00b8ff;
   }
+
   80% {
     transform: translate(1px, 1px);
-    text-shadow: -1px 0 #ff2d95, 1px 0 #00e5ff;
+    text-shadow: -1px 0 #e11d2e, 1px 0 #00b8ff;
   }
+
   100% {
     transform: translate(0);
     text-shadow: none;
   }
 }
 
-/* Respect reduced motion accessibility */
+/* REDUCED MOTION ACCESSIBILITY */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
+
   .film-grain,
   .scanline-sweep,
   .spotlight-sweep,
